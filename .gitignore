@@ -1,0 +1,13 @@
+/build/
+/.vs/
+/out/
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.dll
+*.pdb
+*.ilk
+*.obj
+*.lib
+*.exp
